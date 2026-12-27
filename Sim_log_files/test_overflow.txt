@@ -1,0 +1,43 @@
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 18:22:47 on Dec 27,2026
+# vlog -reportprogress 300 ../Testbench/tb_async_fifo_testcases.v 
+# -- Compiling module async_fifo
+# -- Compiling module tb
+# 
+# Top level modules:
+# 	tb
+# End time: 18:22:47 on Dec 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 18:22:49 on Dec 27,2026, Elapsed time: 0:02:53
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 tb "+testname=test_overflow" -l test_overflow.log 
+# Start time: 18:22:49 on Dec 27,2026
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/jammu/OneDrive/Desktop/GitHub/ASYNCHRONOUS FIFO/Sim_log_files/work.tb
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Refreshing C:/Users/jammu/OneDrive/Desktop/GitHub/ASYNCHRONOUS FIFO/Sim_log_files/work.async_fifo
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.async_fifo
+# ** Warning: (vsim-PLI-3691) Expected a system task, not a system function '$value$plusargs'.
+#    Time: 0 ns  Iteration: 0  Instance: /tb File: ../Testbench/tb_async_fifo_testcases.v Line: 35
+# time=36 write[0] data=36 full=0 error=0
+# time=46 write[1] data=129 full=0 error=0
+# time=56 write[2] data=9 full=0 error=0
+# time=66 write[3] data=99 full=0 error=0
+# time=76 write[4] data=13 full=0 error=0
+# time=86 write[5] data=141 full=0 error=0
+# time=96 write[6] data=101 full=0 error=0
+# time=106 write[7] data=18 full=0 error=0
+# time=116 write[8] data=1 full=0 error=0
+# time=126 write[9] data=13 full=0 error=0
+# time=136 write[10] data=118 full=0 error=0
+# time=146 write[11] data=61 full=0 error=0
+# time=156 write[12] data=237 full=0 error=0
+# time=166 write[13] data=140 full=0 error=0
+# time=176 write[14] data=249 full=0 error=0
+# time=186 write[15] data=198 full=1 error=1
+# time=196 write[16] data=197 full=1 error=1
+# ** Note: $finish    : ../Testbench/tb_async_fifo_testcases.v(57)
+#    Time: 205 ns  Iteration: 1  Instance: /tb
