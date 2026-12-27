@@ -1,0 +1,48 @@
+# End time: 18:36:16 on Dec 27,2026, Elapsed time: 0:13:27
+# Errors: 0, Warnings: 2
+# vsim -novopt -suppress 12110 tb "+testname=test_underflow" -l test_underflow.log 
+# Start time: 18:36:16 on Dec 27,2026
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Users/jammu/OneDrive/Desktop/GitHub/ASYNCHRONOUS FIFO/Sim_log_files/work.tb
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Refreshing C:/Users/jammu/OneDrive/Desktop/GitHub/ASYNCHRONOUS FIFO/Sim_log_files/work.async_fifo
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.async_fifo
+# ** Warning: (vsim-PLI-3691) Expected a system task, not a system function '$value$plusargs'.
+#    Time: 0 ns  Iteration: 0  Instance: /tb File: ../Testbench/tb_async_fifo_testcases.v Line: 35
+# time=36 write[0] data=36 full=0 error=0
+# time=46 write[1] data=129 full=0 error=0
+# time=56 write[2] data=9 full=0 error=0
+# time=66 write[3] data=99 full=0 error=0
+# time=76 write[4] data=13 full=0 error=0
+# time=86 write[5] data=141 full=0 error=0
+# time=96 write[6] data=101 full=0 error=0
+# time=106 write[7] data=18 full=0 error=0
+# time=116 write[8] data=1 full=0 error=0
+# time=126 write[9] data=13 full=0 error=0
+# time=136 write[10] data=118 full=0 error=0
+# time=146 write[11] data=61 full=0 error=0
+# time=156 write[12] data=237 full=0 error=0
+# time=166 write[13] data=140 full=0 error=0
+# time=176 write[14] data=249 full=0 error=0
+# time=186 write[15] data=198 full=1 error=1
+# TIME=204 READ[0] data=36 empty=0 error=0
+# TIME=218 READ[1] data=129 empty=0 error=0
+# TIME=232 READ[2] data=9 empty=0 error=0
+# TIME=246 READ[3] data=99 empty=0 error=0
+# TIME=260 READ[4] data=13 empty=0 error=0
+# TIME=274 READ[5] data=141 empty=0 error=0
+# TIME=288 READ[6] data=101 empty=0 error=0
+# TIME=302 READ[7] data=18 empty=0 error=0
+# TIME=316 READ[8] data=1 empty=0 error=0
+# TIME=330 READ[9] data=13 empty=0 error=0
+# TIME=344 READ[10] data=118 empty=0 error=0
+# TIME=358 READ[11] data=61 empty=0 error=0
+# TIME=372 READ[12] data=237 empty=0 error=0
+# TIME=386 READ[13] data=140 empty=0 error=0
+# TIME=400 READ[14] data=249 empty=0 error=0
+# TIME=414 READ[15] data=198 empty=1 error=1
+# TIME=428 READ[16] data=198 empty=1 error=1
+# ** Note: $finish    : ../Testbench/tb_async_fifo_testcases.v(57)
+#    Time: 441 ns  Iteration: 1  Instance: /tb
